@@ -7,5 +7,5 @@ import random
 def gen():
     num=randdom.randint(1,100)
     return num
-    def fetch():
+def fetch():
         print("aman closed gate")
