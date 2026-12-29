@@ -7,3 +7,4 @@ import random
 def gen():
     num=randdom.randint(1,100)
     return num
+    
